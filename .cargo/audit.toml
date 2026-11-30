@@ -1,3 +1,5 @@
 # zstd 0.13 via solana-rpc-client 3.1 (the Rust client's fetch feature); host-only, no fixed solana release yet.
+# curve25519-dalek 4.1.3 via solana-address, solana-curve25519, ed25519-dalek and others; only the AVX-512 backend is affected, which 4.x enables solely with
+# --cfg curve25519_dalek_backend="unstable_avx512" on nightly (not set here). Fix is 5.1.0, no solana crate depends on 5.x yet.
 [advisories]
-ignore = ["RUSTSEC-2026-0391", "RUSTSEC-2026-0398", "RUSTSEC-2026-0403"]
+ignore = ["RUSTSEC-2026-0391", "RUSTSEC-2026-0398", "RUSTSEC-2026-0403", "RUSTSEC-2026-0620"]
